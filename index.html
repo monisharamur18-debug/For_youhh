@@ -1,0 +1,1135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Little Surprise For Youhh Babee💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --pink: #e8a9b9;
+    --rose: #bd7188;
+    --cream: #fff8f0;
+    --sage: #a9b7a0;
+    --dark: #654b51;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+    animation: fadeIn 1s ease;
+}
+
+.page.active {
+    display: flex;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+/* =========================
+   PAGE 1 - WELCOME
+========================= */
+
+#welcome {
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+
+    background:
+        radial-gradient(circle at 15% 20%, #fce1e7, transparent 35%),
+        radial-gradient(circle at 85% 80%, #e4eadf, transparent 35%),
+        #fff8f0;
+
+    position: relative;
+    padding: 25px;
+}
+
+.welcome-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    color: var(--rose);
+    margin-bottom: 10px;
+}
+
+.bouquet {
+    width: min(290px, 75vw);
+    margin: 10px auto 25px;
+    animation: flowerFloat 3s ease-in-out infinite;
+    filter: drop-shadow(0 12px 12px #d8a5b566);
+}
+
+.bouquet svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@keyframes flowerFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+    50% {
+        transform: translateY(-15px) rotate(3deg);
+    }
+}
+
+.decor {
+    position: absolute;
+    font-size: 25px;
+    opacity: .65;
+    animation: flowerFloat 4s infinite;
+}
+
+.d1 { top: 12%; left: 12%; }
+.d2 { top: 20%; right: 12%; }
+.d3 { bottom: 15%; left: 15%; }
+.d4 { bottom: 12%; right: 15%; }
+
+.password-card {
+    background: #f3d4dc;
+    padding: 22px;
+    border-radius: 22px;
+    width: min(340px, 90%);
+    box-shadow: 0 8px 25px #c88d9b33;
+}
+
+.password-card p {
+    font-family: 'Dancing Script', cursive;
+    font-size: 23px;
+    color: #965d70;
+    margin-bottom: 14px;
+}
+
+.password-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9a2b1;
+    border-radius: 25px;
+    background: #fffaf8;
+    outline: none;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    color: #805967;
+    margin-bottom: 12px;
+}
+
+.password-card button {
+    background: #c87991;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    transition: .3s;
+}
+
+.password-card button:hover {
+    background: #a85e78;
+    transform: translateY(-3px);
+}
+
+.error-message {
+    color: #a34f69;
+    font-size: 12px !important;
+    margin-top: 12px;
+    display: none;
+}
+
+/* =========================
+   COMMON PAGE STYLES
+========================= */
+
+.inner-page {
+    flex-direction: column;
+    align-items: center;
+    padding: 55px 20px;
+
+    background:
+        radial-gradient(circle at 10% 10%, #fbe7e9, transparent 30%),
+        #fffaf5;
+}
+
+.page-heading {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2.7rem, 6vw, 4rem);
+    color: var(--rose);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #997c7d;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.next-btn {
+    margin-top: 45px;
+    padding: 14px 28px;
+    border-radius: 40px;
+    background: #d994a9;
+    color: white;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: .3s;
+    box-shadow: 0 5px 18px #d994a955;
+}
+
+.next-btn:hover {
+    transform: translateY(-4px);
+    background: #bd7188;
+}
+
+/* =========================
+   PAGE 2 - MEMORIES
+========================= */
+
+.photo-stand {
+    width: min(850px, 95%);
+    min-height: 360px;
+    background: #f1dedb;
+    border: 12px solid #d8b5b3;
+    border-radius: 12px;
+    padding: 35px 20px;
+
+    box-shadow: 0 15px 35px #b7838b33;
+
+    position: relative;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.photo-stand::before {
+    content: "";
+    position: absolute;
+    bottom: -65px;
+    width: 75%;
+    height: 55px;
+    background: #c99da0;
+    clip-path: polygon(0 0, 100% 0, 60% 100%, 40% 100%);
+    z-index: -1;
+}
+
+.polaroid {
+    width: 155px;
+    background: white;
+    padding: 10px 10px 22px;
+    box-shadow: 2px 5px 12px #765b4d44;
+    transform: rotate(-4deg);
+    transition: .3s;
+    position: relative;
+}
+
+.polaroid:nth-child(even) {
+    transform: rotate(5deg);
+    margin-top: 20px;
+}
+
+.polaroid:hover {
+    transform: rotate(0) scale(1.08);
+    z-index: 2;
+}
+
+.polaroid img {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    display: block;
+}
+
+.polaroid p {
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 19px;
+    color: #956b70;
+    margin-top: 9px;
+}
+
+.pin {
+    position: absolute;
+    top: -9px;
+    left: 48%;
+    color: #bd7188;
+    font-size: 18px;
+}
+
+.memory-note {
+    font-family: 'Dancing Script', cursive;
+    font-size: 25px;
+    color: #ae7c85;
+    margin-top: 85px;
+    text-align: center;
+}
+
+/* =========================
+   PAGE 3 - LETTER
+========================= */
+
+.letter-wrap {
+    width: min(750px, 95%);
+    position: relative;
+    padding: 18px;
+}
+
+.letter {
+    background: #fffdf8;
+    border: 1px solid #e9d9c9;
+    box-shadow: 0 12px 35px #a37b6930;
+    padding: clamp(35px, 7vw, 65px);
+    min-height: 550px;
+    position: relative;
+}
+
+.letter::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid #eddbd2;
+    pointer-events: none;
+}
+
+.flower-corner {
+    position: absolute;
+    font-size: 65px;
+    z-index: 2;
+    line-height: 1;
+}
+
+.top-flower {
+    top: -5px;
+    left: -5px;
+}
+
+.bottom-flower {
+    bottom: -5px;
+    right: -5px;
+}
+
+.letter h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 37px;
+    color: #bd7188;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.letter-content {
+    position: relative;
+    z-index: 1;
+    font-family: 'Dancing Script', cursive;
+    font-size: 23px;
+    line-height: 1.9;
+    color: #745a59;
+    white-space: pre-line;
+}
+
+.signature {
+    text-align: right;
+    font-family: 'Dancing Script', cursive;
+    font-size: 26px;
+    color: #bd7188;
+    margin-top: 30px;
+}
+
+
+/* =========================
+   PAGE 4 - GIFT
+========================= */
+
+#gift-page {
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 20% 20%, #f9e1e6, transparent 35%),
+        radial-gradient(circle at 80% 80%, #e7ecdf, transparent 35%),
+        #fff8f0;
+}
+
+.gift-heading {
+    font-family: 'Dancing Script', cursive;
+    font-size: 38px;
+    color: var(--rose);
+    margin-bottom: 45px;
+    padding: 0 15px;
+}
+
+.gift {
+    width: 175px;
+    height: 145px;
+    position: relative;
+    cursor: pointer;
+    margin-top: 45px;
+    transition: .3s;
+}
+
+.gift:hover {
+    transform: scale(1.06);
+}
+
+.gift-box {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 175px;
+    height: 105px;
+    background: #e9a7b9;
+    border-radius: 5px;
+    box-shadow: 0 12px 20px #b97a8b44;
+}
+
+.gift-box::before {
+    content: "";
+    position: absolute;
+    left: 72px;
+    height: 100%;
+    width: 30px;
+    background: #fff0d8;
+}
+
+.gift-lid {
+    position: absolute;
+    top: 20px;
+    left: -9px;
+    width: 193px;
+    height: 35px;
+    background: #d787a1;
+    border-radius: 6px;
+    z-index: 2;
+    transition: transform .7s ease;
+}
+
+.gift-lid::after {
+    content: "";
+    position: absolute;
+    left: 81px;
+    width: 30px;
+    height: 35px;
+    background: #fff0d8;
+}
+
+.bow {
+    position: absolute;
+    top: -15px;
+    left: 69px;
+    font-size: 48px;
+    z-index: 3;
+    transition: .5s;
+}
+
+.gift.opened .gift-lid {
+    transform: translate(-30px, -90px) rotate(-25deg);
+}
+
+.gift.opened .bow {
+    transform: translate(-30px, -90px) rotate(-25deg);
+}
+
+.gift-message {
+    display: none;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    color: #bd7188;
+    margin: 40px 15px 0;
+    animation: messageAppear 1.5s ease forwards;
+}
+
+.gift-message.show {
+    display: block;
+}
+
+.click-hint {
+    margin-top: 35px;
+    color: #a77c82;
+    font-size: 14px;
+}
+
+/* =========================
+   BALLOONS & CONFETTI
+========================= */
+
+.balloon {
+    position: fixed;
+    bottom: -130px;
+    width: 48px;
+    height: 62px;
+    border-radius: 50%;
+    z-index: 10;
+    animation: balloonUp 5s ease-in forwards;
+    pointer-events: none;
+}
+
+.balloon::after {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    left: 22px;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 12px solid currentColor;
+}
+
+.balloon::before {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 65px;
+    background: #a78a82;
+    top: 60px;
+    left: 24px;
+}
+
+@keyframes balloonUp {
+    0% {
+        transform: translateY(0) rotate(0);
+    }
+    50% {
+        transform: translateY(-55vh) rotate(12deg);
+    }
+    100% {
+        transform: translateY(-125vh) rotate(-15deg);
+    }
+}
+
+@keyframes messageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.confetti {
+    position: fixed;
+    top: -20px;
+    width: 9px;
+    height: 13px;
+    z-index: 10;
+    pointer-events: none;
+    animation: confettiFall 4s linear forwards;
+}
+
+@keyframes confettiFall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media(max-width: 600px) {
+
+    .inner-page {
+        padding: 45px 12px;
+    }
+
+    .photo-stand {
+        padding: 25px 12px;
+        gap: 15px;
+    }
+
+    .polaroid {
+        width: 125px;
+    }
+
+    .polaroid img {
+        height: 125px;
+    }
+
+    .letter {
+        padding: 45px 28px;
+    }
+
+    .letter-content {
+        font-size: 20px;
+    }
+
+    .flower-corner {
+        font-size: 48px;
+    }
+
+    .gift-heading {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     PAGE 1 - WELCOME
+========================= -->
+
+<section class="page active" id="welcome">
+
+    <span class="decor d1">🌷</span>
+    <span class="decor d2">✨</span>
+    <span class="decor d3">🌸</span>
+    <span class="decor d4">🤍</span>
+
+    <h1 class="welcome-title">
+        A Little Surprise For Uhhh Babee💗
+    </h1>
+
+    <!-- Illustrated flower bouquet -->
+
+    <div class="bouquet">
+
+        <svg viewBox="0 0 300 310"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <defs>
+                <linearGradient id="wrap" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#f4cbd5"/>
+                    <stop offset="100%" stop-color="#d994a9"/>
+                </linearGradient>
+            </defs>
+
+            <!-- Stems -->
+
+            <g fill="none" stroke="#82977c"
+               stroke-width="4" stroke-linecap="round">
+
+                <path d="M145 145 L130 240"/>
+                <path d="M155 140 L165 240"/>
+                <path d="M120 135 L140 240"/>
+                <path d="M180 135 L160 240"/>
+                <path d="M95 125 L135 240"/>
+                <path d="M205 125 L160 240"/>
+
+            </g>
+
+            <!-- Leaves -->
+
+            <g fill="#a7b99b">
+
+                <ellipse cx="115" cy="195" rx="10" ry="23"
+                         transform="rotate(-45 115 195)"/>
+
+                <ellipse cx="181" cy="190" rx="10" ry="24"
+                         transform="rotate(45 181 190)"/>
+
+                <ellipse cx="135" cy="215" rx="9" ry="20"
+                         transform="rotate(-40 135 215)"/>
+
+                <ellipse cx="165" cy="218" rx="9" ry="20"
+                         transform="rotate(40 165 218)"/>
+
+            </g>
+
+            <!-- Pink flower -->
+
+            <g transform="translate(110 90)">
+
+                <g fill="#e9a5b8">
+
+                    <ellipse cy="-18" rx="11" ry="19"/>
+                    <ellipse cy="18" rx="11" ry="19"/>
+                    <ellipse cx="-18" rx="19" ry="11"/>
+                    <ellipse cx="18" rx="19" ry="11"/>
+
+                    <ellipse cx="-13" cy="-13" rx="11" ry="17"
+                             transform="rotate(-45 -13 -13)"/>
+
+                    <ellipse cx="13" cy="-13" rx="11" ry="17"
+                             transform="rotate(45 13 -13)"/>
+
+                </g>
+
+                <circle r="10" fill="#e9c77d"/>
+
+            </g>
+
+            <!-- Second flower -->
+
+            <g transform="translate(180 85)">
+
+                <g fill="#f1c4ce">
+
+                    <ellipse cy="-17" rx="10" ry="18"/>
+                    <ellipse cy="17" rx="10" ry="18"/>
+                    <ellipse cx="-17" rx="18" ry="10"/>
+                    <ellipse cx="17" rx="18" ry="10"/>
+
+                    <ellipse cx="-12" cy="-12" rx="10" ry="16"
+                             transform="rotate(-45 -12 -12)"/>
+
+                    <ellipse cx="12" cy="-12" rx="10" ry="16"
+                             transform="rotate(45 12 -12)"/>
+
+                </g>
+
+                <circle r="9" fill="#e6bb76"/>
+
+            </g>
+
+            <!-- Third flower -->
+
+            <g transform="translate(145 45)">
+
+                <g fill="#d99bbd">
+
+                    <ellipse cy="-16" rx="9" ry="17"/>
+                    <ellipse cy="16" rx="9" ry="17"/>
+                    <ellipse cx="-16" rx="17" ry="9"/>
+                    <ellipse cx="16" rx="17" ry="9"/>
+
+                    <ellipse cx="-11" cy="-11" rx="9" ry="15"
+                             transform="rotate(-45 -11 -11)"/>
+
+                    <ellipse cx="11" cy="-11" rx="9" ry="15"
+                             transform="rotate(45 11 -11)"/>
+
+                </g>
+
+                <circle r="8" fill="#edcf91"/>
+
+            </g>
+
+            <!-- Small flowers -->
+
+            <circle cx="78" cy="130" r="9" fill="#fff0e9"/>
+            <circle cx="78" cy="130" r="4" fill="#e4b96e"/>
+
+            <circle cx="218" cy="125" r="9" fill="#fff0e9"/>
+            <circle cx="218" cy="125" r="4" fill="#e4b96e"/>
+
+            <!-- Wrapping paper -->
+
+            <path d="M88 165 L212 165 L175 275 L125 275 Z"
+                  fill="url(#wrap)"/>
+
+            <path d="M88 165 L150 205 L125 275 Z"
+                  fill="#f8dce2"/>
+
+            <path d="M212 165 L150 205 L175 275 Z"
+                  fill="#e7b3c1"/>
+
+            <!-- Ribbon -->
+
+            <path d="M135 205 Q110 185 120 175
+                     Q140 170 150 202
+                     Q160 170 180 175
+                     Q190 190 165 205 Z"
+                  fill="#bd7188"/>
+
+            <circle cx="150" cy="204" r="8" fill="#a85e78"/>
+
+        </svg>
+
+    </div>
+
+    <!-- Password box -->
+
+    <div class="password-card">
+
+        <p>Guess the password to see the surprise ♡</p>
+
+        <form onsubmit="checkPassword(event)">
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your secret password..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit">
+                Unlock surprise 💗
+            </button>
+
+        </form>
+
+        <p class="error-message" id="error">
+            Oopsieee, try again guurlll! 💗
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PAGE 2 - MEMORIES
+========================= -->
+
+<section class="page inner-page" id="memories">
+
+    <h1 class="page-heading">Our Little Memories ♡</h1>
+
+    <p class="subtitle">
+        Every picture has a story, and every story has you.
+    </p>
+
+    <div class="photo-stand">
+
+        <div class="polaroid">
+            <span class="pin">📌</span>
+            <img src="images/memory1.jpg" alt="My person">
+            <p>My person</p>
+        </div>
+
+        <div class="polaroid">
+            <span class="pin">📌</span>
+            <img src="images/memory2.jpg" alt="My favourite day">
+            <p>My favourite day</p>
+        </div>
+
+        <div class="polaroid">
+            <span class="pin">📌</span>
+            <img src="images/memory3.jpg" alt="Little moments">
+            <p>Little moments</p>
+        </div>
+
+        <div class="polaroid">
+            <span class="pin">📌</span>
+            <img src="images/memory4.jpg" alt="Forever chaos">
+            <p>Forever chaos</p>
+        </div>
+
+        <div class="polaroid">
+            <span class="pin">📌</span>
+            <img src="images/memory5.jpg" alt="To many more">
+            <p>To many more</p>
+        </div>
+
+        <div class="polaroid">
+            <span class="pin">📌</span>
+            <img src="images/memory6.jpg" alt="Us being us">
+            <p>Us being us</p>
+        </div>
+
+    </div>
+
+    <p class="memory-note">
+        "Some people make ordinary days unforgettable. And for me it's you"
+    </p>
+
+    <button class="next-btn"
+        onclick="goToPage('letter-page')">
+
+        Do you wanna see what i have for youu?? →
+
+    </button>
+
+</section>
+
+
+<!-- =========================
+     PAGE 3 - LETTER
+========================= -->
+
+<section class="page inner-page" id="letter-page">
+
+    <h1 class="page-heading">A Letter For You 💌</h1>
+
+    <p class="subtitle">
+        A few words from my heart to yours.
+    </p>
+
+    <div class="letter-wrap">
+
+        <span class="flower-corner top-flower">🌸</span>
+
+        <span class="flower-corner bottom-flower">🌷</span>
+
+        <div class="letter">
+
+            <h2>To my favourite girl...</h2>
+
+            <!-- Replace this with your personal letter -->
+
+            <div class="letter-content">
+
+My BBG,
+
+First of all, HAPPIEST BIRTHDAYYYY LOVIEEE!!💗
+
+I honestly don't even know where to begin because there are so many things I want to tell you.
+
+I just want you to know how grateful I am to have you in my life. From our random conversations to our silly jokes, our laughs, our little fights and all those unforgettable moments, every bit of it means so much to me.
+
+You have become such an important part of my life, and I hope you never forget how special you are. But then you do forget me sometime (However i can't do that to you)
+
+Thank you for being YOU. Thank you for all the memories, for listening to me, for making ordinary days special and for being someone I can always share my happiness with.
+
+I wish this new chapter of your life brings you endless happiness, love, success and everything your heart wishes for.
+
+No matter how much we grow, change or how busy life gets, I hope we always make time for our little world. (You should promise me on this NO MATTER WHAT)
+
+I love you so much, and I hope today makes you feel as special as you truly are.
+
+Here's to more memories, more laughter, more adventures and a lifetime of friendship.
+
+            </div>
+
+            <p class="signature">
+
+                With lots of love,<br>
+                Your forever person ♡
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <button class="next-btn"
+        onclick="goToPage('gift-page')">
+
+        One last CUTE THING for you 🎁
+
+    </button>
+
+</section>
+
+
+<!-- =========================
+     PAGE 4 - FINAL GIFT
+========================= -->
+
+<section class="page" id="gift-page">
+
+    <h1 class="gift-heading">
+        And now... your final surprise! ♡
+    </h1>
+
+    <div class="gift" id="gift" onclick="openGift()">
+
+        <div class="gift-lid"></div>
+
+        <div class="bow">🎀</div>
+
+        <div class="gift-box"></div>
+
+    </div>
+
+    <p class="click-hint" id="hint">
+        Click the gift box to see what's inside! 💗
+    </p>
+
+    <h1 class="gift-message" id="gift-message">
+        Happiest birthday my guurrlll 💗
+    </h1>
+
+</section>
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+// PAGE NAVIGATION
+
+function goToPage(pageId) {
+
+    document.querySelectorAll('.page').forEach(page => {
+
+        page.classList.remove('active');
+
+    });
+
+    document.getElementById(pageId).classList.add('active');
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+
+}
+
+
+// PASSWORD CHECK
+
+function checkPassword(event) {
+
+    event.preventDefault();
+
+    const password =
+        document.getElementById("password").value;
+
+    const error =
+        document.getElementById("error");
+
+    if (password === "i_love_you") {
+
+        error.style.display = "none";
+
+        document.getElementById("password").value = "";
+
+        goToPage("memories");
+
+    } else {
+
+        error.style.display = "block";
+
+    }
+
+}
+
+
+// GIFT OPENING
+
+let giftOpened = false;
+
+function openGift() {
+
+    if (giftOpened) return;
+
+    giftOpened = true;
+
+    const gift = document.getElementById("gift");
+
+    const message =
+        document.getElementById("gift-message");
+
+    const hint =
+        document.getElementById("hint");
+
+    gift.classList.add("opened");
+
+    hint.style.display = "none";
+
+
+    // BALLOON ANIMATION
+
+    const balloonColors = [
+        "#e9a4b7",
+        "#d9b5d0",
+        "#b6c6a8",
+        "#f3c9a7",
+        "#c5b4df",
+        "#f2d7dd"
+    ];
+
+    for (let i = 0; i < 18; i++) {
+
+        setTimeout(() => {
+
+            const balloon = document.createElement("div");
+
+            balloon.className = "balloon";
+
+            const color = balloonColors[
+                Math.floor(Math.random() * balloonColors.length)
+            ];
+
+            balloon.style.background = color;
+
+            balloon.style.color = color;
+
+            balloon.style.left = Math.random() * 95 + "vw";
+
+            balloon.style.animationDuration =
+                (4 + Math.random() * 3) + "s";
+
+            document.body.appendChild(balloon);
+
+            setTimeout(() => {
+                balloon.remove();
+            }, 7500);
+
+        }, i * 180);
+
+    }
+
+
+    // CONFETTI ANIMATION
+
+    const confettiColors = [
+        "#e9a4b7",
+        "#f3c9a7",
+        "#b6c6a8",
+        "#d9b5d0",
+        "#fff0d8"
+    ];
+
+    for (let i = 0; i < 65; i++) {
+
+        const confetti = document.createElement("div");
+
+        confetti.className = "confetti";
+
+        confetti.style.left = Math.random() * 100 + "vw";
+
+        confetti.style.background =
+            confettiColors[
+                Math.floor(Math.random() * confettiColors.length)
+            ];
+
+        confetti.style.animationDelay =
+            Math.random() * 2 + "s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(() => {
+            confetti.remove();
+        }, 6500);
+
+    }
+
+
+    // FINAL BIRTHDAY MESSAGE
+
+    setTimeout(() => {
+
+        message.classList.add("show");
+
+    }, 1200);
+
+}
+
+</script>
+
+</body>
+</html>
